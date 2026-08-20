@@ -1,0 +1,14 @@
+#headerx1 {
+    font-size: 100px;
+    position: absolute;
+}
+#headerx2 {
+    font-size: 100px;
+    position: absolute;
+    left: 25vw;
+}
+#headerx3 {
+    font-size: 100px;
+    position: absolute;
+    left: 50vw; 
+} 
